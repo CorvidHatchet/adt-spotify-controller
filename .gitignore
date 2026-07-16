@@ -1,0 +1,22 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Python (kiosk serves via python http.server)
+__pycache__/
+*.pyc
+
+# Local, user-specific overrides (keep your real Client ID out of git if you fork config)
+js/config.local.js
+
+# NEVER commit firmware dumps / images pulled off the panel
+*.img
+*.bin
+emmc-*.img
+factory*.img
+*.dump
+*.log
